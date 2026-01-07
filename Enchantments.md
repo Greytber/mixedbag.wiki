@@ -1,0 +1,9 @@
+Mixed Bag adds 2 new enchantments, both of which are Sickle exclusive enchantments, indicated with <img height="21" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/sickle_enchant_icon.png"> icon in front of its name.
+<br>
+While these enchantments can be applied to regular swords they will be in fact returned to the player as enchanted books due to being put on an invalid item.
+
+### Sickle Enchantments
+---
+[[Gashing]]
+ 
+[[Overload]]
