@@ -25,6 +25,7 @@ Diamond sickles like all diamond equipment can be upgraded to netherite. Due to 
 Sickles take all the sword enchantments, including damage increasing enchantments, which do not increase charge attack's damage, rather it's increased by sweeping edge instead.
 <br>
 <br>
-Additionally, sickles have two special enchantments which can be found as a structure loot, being Overload and Gashing
-While theae enchantments can be applied to regular swords they will be in fact returned to the player as enchanted books.
+Additionally, sickles have two special enchantments which can be found as a structure loot, being [[Gashing]] and [[Overload]].
+<br>
+While these enchantments can be applied to regular swords they will be in fact returned to the player as enchanted books due to being put on an invalid item.
 <br>
