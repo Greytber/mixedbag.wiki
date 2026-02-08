@@ -1,6 +1,6 @@
 <img width="72" src="https://github.com/Greytber/mixedbag/blob/58cd05d353805f86d91294b4707129c5d8173846/other/wiki/riding_crop.png" align="right">
 
-Riding crop is an utility tool used to temporarily speed up mounts. It is crafted with a stick, copper ingot and a piece of leather.
+Riding crop is an utility tool used to temporarily speed up mounts. It is crafted with a stick, copper ingot and a piece of leather. It has 128 durability.
 <br>
 
 
