@@ -1,2 +1,1 @@
-# Wiki under construction! Not everything's fully documented yet!
-Mixed Bag adds a new tiered weapon, a riding utility tool and several food items, which are describes in latter parts of this wiki
+Mixed Bag is a small datapack adding various new items, such as a new tiered weapon, a riding utility tool, a pet carrier, a new repair material, several food items and more!
