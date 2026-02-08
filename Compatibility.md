@@ -14,4 +14,7 @@ Copper Sickles are compatibile with SE's copper equipment oxidization, having pr
 # [SPiNDLE](https://modrinth.com/datapack/spindle)
 Copper Cats and Wolves have their data fixed upon deploying (why would you store them in Pet Carrier though?)
 
+# [Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns)
+Sickle enchantments are added to some structure's enchantment tag, allowing them to be a part of the loot!
+
 ### And... more? In the future?
