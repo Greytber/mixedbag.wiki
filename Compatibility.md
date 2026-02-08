@@ -11,4 +11,7 @@ When Myriad is present, there are additional recipes for [[Mortar and Pestle]].
 # [Survivor's Elegy](https://modrinth.com/datapack/survivors-elegy)
 Copper Sickles are compatibile with SE's copper equipment oxidization, having proper textures and names.
 
+# [SPiNDLE](https://modrinth.com/datapack/spindle)
+Copper Cats and Wolves have their data fixed upon deploying (why would you store them in Pet Carrier though?)
+
 ### And... more? In the future?
