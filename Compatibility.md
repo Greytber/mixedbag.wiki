@@ -6,9 +6,9 @@ Certain system in the datapack are designed to be able to handle additional comp
 Additionally, there is extra compatibility addes with certain other datapacks
 
 # [Myriad](https://modrinth.com/datapack/myriad)
-When Myriad is present, there are additional recipes for [[Mortar and Pestle]]
+When Myriad is present, there are additional recipes for [[Mortar and Pestle]].
 
 # [Survivor's Elegy](https://modrinth.com/datapack/survivors-elegy)
-Copper Sickles are compatibile with SE's copper equipment oxidization, having proper textures and names
+Copper Sickles are compatibile with SE's copper equipment oxidization, having proper textures and names.
 
 ### And... more? In the future?
