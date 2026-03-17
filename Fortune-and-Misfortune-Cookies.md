@@ -1,6 +1,6 @@
 <img width="136" src="https://github.com/Greytber/mixedbag/blob/ecc1cabd7b699cbec388dc864d51fe3ca61f665b/other/wiki/fortune_cookies.png" align="right">
 
-Chocolate bar is an additional use for cocoa beans, being a food item providing 6 saturation and 4 nutrition. Both provide 1 saturation and 2 saturation points, with the benefit of being able to be eaten any time
+Fortune and Misfortune Cookies are a food item providing 1 saturation and 2 saturation points, with the benefit of being able to be eaten any time
 <br>
 # Obtaining
 <img align="left" width="340" src="https://github.com/Greytber/mixedbag/blob/ecc1cabd7b699cbec388dc864d51fe3ca61f665b/other/wiki/recipe_cookie_fortune.png">
