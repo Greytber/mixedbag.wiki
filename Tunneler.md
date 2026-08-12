@@ -1,4 +1,4 @@
-Tunneler is an enchantment for pickaxes and shovel that builds up block breaking speed with each mined block.
+Tunneler is an enchantment for pickaxes and shovel that builds up block breaking speed with each mined block. It is mutually exclusive with Efficiency.
 
 ### Effects
 ---
