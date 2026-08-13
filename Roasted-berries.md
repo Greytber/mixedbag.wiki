@@ -1,2 +1,2 @@
-<img width="136" src="https://github.com/Greytber/mixedbag/blob/917e84df49c1eb72b68dbf616c54512baaa3b9ce/other/wiki/roasted_berries.png" align="right">
+<img width="136" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/roasted_berries.png" align="right">
 Roasted berries are variants of sweet/glow berries, which provide additional nutrition point compared to their uncooked counterpart. They are obtained by putting berries in furnace, smoker or a campfire
