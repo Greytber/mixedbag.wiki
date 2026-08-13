@@ -1,4 +1,4 @@
-<img width="72" src="https://github.com/Greytber/mixedbag/blob/a05b235f94ba00f7de8652c0ab45d293adfb1ce8/other/wiki/pet_carrier.png" align="right">
+<img width="72" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/pet_carrier.png" align="right">
 
 Pet Carrier is an utility tool used to transport and store small animals.
 <br>
@@ -6,7 +6,7 @@ Pet Carrier is an utility tool used to transport and store small animals.
 
 
 # Obtaining
-<img align="left" width="340" src="https://github.com/Greytber/mixedbag/blob/a05b235f94ba00f7de8652c0ab45d293adfb1ce8/other/wiki/recipe_pet_carrier.png">
+<img align="left" width="340" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/recipe_pet_carrier.png">
 Pet Carrier is crafted with the following recipe.
 <br>
 <br>
