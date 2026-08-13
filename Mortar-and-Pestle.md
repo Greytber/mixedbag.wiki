@@ -1,4 +1,4 @@
-<img width="72" src="https://github.com/Greytber/mixedbag/blob/ecc1cabd7b699cbec388dc864d51fe3ca61f665b/other/wiki/mortar.png" align="right">
+<img width="72" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/mortar.png" align="right">
 
 Mortar and Pestle is an utility tool used to grind various materials and blocks to their simpler forms. It has 128 durability.
 <br>
@@ -6,7 +6,7 @@ Mortar and Pestle is an utility tool used to grind various materials and blocks 
 
 
 # Obtaining
-<img align="left" width="340" src="https://github.com/Greytber/mixedbag/blob/ecc1cabd7b699cbec388dc864d51fe3ca61f665b/other/wiki/recipe_mortar.png">
+<img align="left" width="340" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/recipe_mortar.png">
 Mortar and Pestle is crafted with the following recipe.
 <br>
 <br>
