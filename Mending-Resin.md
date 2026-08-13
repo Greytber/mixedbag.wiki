@@ -1,4 +1,4 @@
-<img width="72" src="https://github.com/Greytber/mixedbag/blob/f766e2e5c71bf8d1bc0ab0be5460851ee7bf167f/other/wiki/mending_resin.png" align="right">
+<img width="72" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/mending_resin.png" align="right">
 Mending Resin is a new item which can be used to repair any equipment
 
 # Obtaining
