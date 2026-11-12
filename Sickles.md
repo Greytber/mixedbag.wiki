@@ -8,8 +8,11 @@ Strength of the attack depends on the charge stage of attack, which increases af
 After a successful charge attack (hitting at least one mob with it) player is granted invincibility to most damage types for a second.
 <br>
 
+# Dual wielding
+Holding sickles in both arms grant the player a huge attack speed boost, which allows for the quick stream of attacks.
+
 # Stats
-Sickles have 1 less damage than their sword equivalent and 2 less damage for their charged attack.
+Sickles have 1 less damage than their sword equivalent.
 Sickles also have a faster attack speed of 1.8
 <br>
 
@@ -25,7 +28,7 @@ Diamond sickles like all diamond equipment can be upgraded to netherite. Due to 
 Sickles take all the sword enchantments, including damage increasing enchantments, which do not increase charge attack's damage, rather it's increased by sweeping edge instead.
 <br>
 <br>
-Additionally, sickles have two special enchantments which can be found as a structure loot, being [[Gashing]] and [[Overload]].
+Additionally, sickles have two special enchantments which can be found as a structure loot, being [[Gashing]], [[Overload]] and [[Mirroring]].
 <br>
 While these enchantments can be applied to regular swords they will be in fact returned to the player as enchanted books due to being put on an invalid item.
 <br>
