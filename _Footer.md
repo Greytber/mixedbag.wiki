@@ -24,5 +24,11 @@
 <a href="https://github.com/Greytber/mixedbag/wiki/Gashing"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/sickle_enchant_icon.png" align="absmiddle"> Gashing</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Overload"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/sickle_enchant_icon.png" align="absmiddle"> Overload</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Mirroring"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/sickle_enchant_icon.png" align="absmiddle"> Mirroring</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Cushion"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/mace_enchant_icon.png" align="absmiddle"> Cushion</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Tunneler"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/pickaxe_enchant_icon.png" align="absmiddle"> Tunneler</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Siphoning"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/pickaxe_enchant_icon.png" align="absmiddle"> Siphoning</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Stasis"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/saddle_enchant_icon.png" align="absmiddle"> Stasis</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Head Start"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/leggings_enchant_icon.png" align="absmiddle"> Head Start</a>
         </td>
     </tr>
+    <tr>
+        <td>Technical</td>
+        <td>
+<a href="https://github.com/Greytber/mixedbag/wiki/Settings"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/icon_technical.png" align="absmiddle"> Settings</a>    <a href="https://github.com/Greytber/mixedbag/wiki/Compatibility"><img height="16" src="https://github.com/Greytber/mixedbag/blob/main/other/wiki/icon_technical.png" align="absmiddle"> Compatibility</a>
+        </td>
+    </tr>
   </tbody>
 </table>
